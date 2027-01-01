@@ -147,3 +147,24 @@
   }
   #options{min-height:390px!important}
 }
+
+/* Bilingual UI and simulated-scale results — January 2027 */
+.explanation-language{margin:14px 0;border:1px solid #cbd5e1;border-radius:10px;background:#fff;overflow:hidden}
+.explanation-language>summary{font-weight:700;font-size:1.05rem;cursor:pointer;padding:12px 14px;background:#e8effd;color:#263c74;list-style-position:inside}
+.explanation-language.vietnamese>summary{background:#dff5e7;color:#17623f}
+.language-content{padding:12px 15px;overflow-wrap:anywhere}
+.language-content .analysis-line{margin:12px 0}
+.language-content .deep-explanation{margin:10px 0}
+.language-content .wrong-card{display:block;padding:10px 0}
+.language-content .wrong-card div{margin-top:4px}
+.donut-score{text-align:center;display:flex;flex-direction:column;line-height:1.05}
+.donut-score small{font-size:.85rem;font-weight:600;color:#64748b;margin-top:5px}
+.score-disclaimer{font-size:.8rem;line-height:1.45;color:#475569;margin:8px 0 12px}
+.history-score small{display:block;font-size:.72rem;font-weight:500;color:#64748b}
+@media(max-width:560px){.language-content{padding:9px 10px}.explanation-language>summary{padding:10px}.donut-score{font-size:1.5rem}}
+
+/* Core Concepts v2.1 language selection */
+.explanation-language-select{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0;font-size:.9rem;font-weight:600}
+.explanation-language-select select{color:#1e293b;background:#fff;border:1px solid #b7c6d6;border-radius:7px;padding:7px 10px;max-width:100%;font:inherit}
+[data-explanation-language="vi"] .explanation-language:not(.vietnamese),[data-explanation-language="en"] .explanation-language.vietnamese{display:none}
+.explanation-source{font-size:.8rem;color:#475569;overflow-wrap:anywhere;border-top:1px dashed #cbd5e1;margin-top:10px;padding-top:8px}
